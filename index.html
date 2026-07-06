@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OfferPilot | 产品经理项目作品集</title>
+    <meta
+      name="description"
+      content="OfferPilot 产品经理作品集项目，展示竞品分析、PRD、信息架构、路线图与高保真原型。"
+    />
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script defer src="./assets/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div class="brand">
+          <span class="brand-mark">OP</span>
+          <div>
+            <strong>OfferPilot</strong>
+            <span>产品经理作品集项目</span>
+          </div>
+        </div>
+        <div class="topbar-meta">独立产品项目 · 2026.05 - 2026.07</div>
+      </div>
+    </header>
+
+    <div class="page">
+      <aside class="sidebar">
+        <nav class="toc">
+          <a href="#overview">项目概览</a>
+          <a href="#problem">问题定义</a>
+          <a href="#solution">解决方案</a>
+          <a href="#prototype">原型展示</a>
+          <a href="#scope">功能范围</a>
+          <a href="#roadmap">路线图</a>
+          <a href="#docs">项目文档</a>
+          <a href="#interview">面试表达</a>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <section id="overview" class="band hero-band">
+          <div class="container hero">
+            <div class="hero-copy">
+              <p class="eyebrow">求职管理产品案例</p>
+              <h1>把零散求职动作，整理成可执行的产品闭环</h1>
+              <p class="hero-text">
+                OfferPilot
+                面向应届生和转岗求职者，聚焦岗位收集、投递管理、简历匹配与面试复盘四个关键环节，目标是降低求职过程中的切换成本与信息损耗。
+              </p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#docs">查看交付物</a>
+                <a class="button button-secondary" href="./docs/03-prd.md">打开 PRD</a>
+              </div>
+            </div>
+
+            <div class="hero-panel">
+              <div class="stat-grid">
+                <article class="stat-card">
+                  <strong>6</strong>
+                  <span>份核心交付物</span>
+                </article>
+                <article class="stat-card">
+                  <strong>3</strong>
+                  <span>个 P0 模块</span>
+                </article>
+                <article class="stat-card">
+                  <strong>2</strong>
+                  <span>阶段 MVP 规划</span>
+                </article>
+                <article class="stat-card">
+                  <strong>1</strong>
+                  <span>套 GitHub 展示页</span>
+                </article>
+              </div>
+
+              <div class="mini-board">
+                <div class="mini-column">
+                  <h3>收集中</h3>
+                  <div class="mini-item"></div>
+                  <div class="mini-item short"></div>
+                </div>
+                <div class="mini-column">
+                  <h3>已投递</h3>
+                  <div class="mini-item accent"></div>
+                  <div class="mini-item"></div>
+                </div>
+                <div class="mini-column">
+                  <h3>面试中</h3>
+                  <div class="mini-item warm"></div>
+                  <div class="mini-item short"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="problem" class="band">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Problem</p>
+              <h2>用户不是找不到岗位，而是很难把动作串起来</h2>
+            </div>
+
+            <div class="three-up">
+              <article class="info-card">
+                <h3>信息分散</h3>
+                <p>岗位收藏在招聘平台，投递记录在 Excel，面试笔记在备忘录，过程缺乏统一视图。</p>
+              </article>
+              <article class="info-card">
+                <h3>简历定制低效</h3>
+                <p>同一份简历反复修改但没有版本管理，很难快速对齐不同 JD 的关键词和要求。</p>
+              </article>
+              <article class="info-card">
+                <h3>复盘无法沉淀</h3>
+                <p>用户很难系统记录每次面试反馈，导致下一次准备仍然从零开始。</p>
+              </article>
+            </div>
+
+            <div class="dual-panel">
+              <article class="plain-panel">
+                <h3>目标用户</h3>
+                <ul class="stack-list">
+                  <li>应届生：第一次进入完整求职流程，缺少管理方法。</li>
+                  <li>转岗用户：需要为不同岗位快速定制简历并追踪反馈。</li>
+                  <li>高频投递用户：一周投递多个岗位，状态切换密集。</li>
+                </ul>
+              </article>
+              <article class="plain-panel">
+                <h3>机会判断</h3>
+                <ul class="stack-list">
+                  <li>招聘平台强在岗位供给，但弱在个人求职管理。</li>
+                  <li>简历工具强在单点效率，但弱在流程闭环。</li>
+                  <li>产品机会在于把“管理”和“匹配”做成同一套体验。</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="solution" class="band alt-band">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Solution</p>
+              <h2>先做 MVP，再围绕关键节点补足复盘能力</h2>
+            </div>
+
+            <div class="feature-grid">
+              <article class="feature-card">
+                <div class="feature-index">P0</div>
+                <h3>岗位收集中心</h3>
+                <p>统一录入岗位信息，沉淀 JD、投递渠道、截止时间与优先级，减少跨平台切换。</p>
+              </article>
+              <article class="feature-card">
+                <div class="feature-index">P0</div>
+                <h3>求职看板</h3>
+                <p>用看板管理“待投递、已投递、笔试、面试、Offer、归档”等状态，突出下一步动作。</p>
+              </article>
+              <article class="feature-card">
+                <div class="feature-index">P0</div>
+                <h3>JD-简历匹配</h3>
+                <p>提取岗位关键词并关联简历版本，帮助用户快速判断差距与修改方向。</p>
+              </article>
+              <article class="feature-card">
+                <div class="feature-index">P1</div>
+                <h3>面试复盘模板</h3>
+                <p>按岗位、轮次与面试问题结构化记录复盘内容，为下一次准备提供可复用素材。</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="prototype" class="band">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Prototype</p>
+              <h2>用于 GitHub 展示的高保真关键页面</h2>
+            </div>
+
+            <div class="screen-grid">
+              <article class="screen-card">
+                <div class="screen-title">页面一：求职工作台</div>
+                <div class="screen">
+                  <div class="screen-bar">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="screen-body dashboard">
+                    <div class="dashboard-sidebar">
+                      <div class="menu-pill active"></div>
+                      <div class="menu-pill"></div>
+                      <div class="menu-pill short"></div>
+                      <div class="menu-pill"></div>
+                    </div>
+                    <div class="dashboard-main">
+                      <div class="dashboard-top">
+                        <div class="headline-block wide"></div>
+                        <div class="headline-block"></div>
+                      </div>
+                      <div class="kanban-row">
+                        <div class="kanban-col">
+                          <div class="kanban-head">待投递</div>
+                          <div class="ticket"></div>
+                          <div class="ticket short"></div>
+                        </div>
+                        <div class="kanban-col">
+                          <div class="kanban-head">已投递</div>
+                          <div class="ticket accent"></div>
+                          <div class="ticket"></div>
+                        </div>
+                        <div class="kanban-col">
+                          <div class="kanban-head">面试中</div>
+                          <div class="ticket warm"></div>
+                          <div class="ticket short"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="screen-card">
+                <div class="screen-title">页面二：JD 匹配分析</div>
+                <div class="screen">
+                  <div class="screen-bar">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="screen-body analysis">
+                    <div class="analysis-left">
+                      <div class="paragraph-block large"></div>
+                      <div class="paragraph-block"></div>
+                      <div class="paragraph-block"></div>
+                    </div>
+                    <div class="analysis-right">
+                      <div class="score-ring">78%</div>
+                      <div class="tag-row">
+                        <span class="tag good">Python</span>
+                        <span class="tag good">数据分析</span>
+                        <span class="tag gap">SQL</span>
+                        <span class="tag gap">B 端经验</span>
+                      </div>
+                      <div class="action-list">
+                        <div class="action-item"></div>
+                        <div class="action-item short"></div>
+                        <div class="action-item"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="screen-card">
+                <div class="screen-title">页面三：面试复盘</div>
+                <div class="screen">
+                  <div class="screen-bar">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="screen-body review">
+                    <div class="review-summary">
+                      <div class="review-card"></div>
+                      <div class="review-card accent"></div>
+                      <div class="review-card warm"></div>
+                    </div>
+                    <div class="review-notes">
+                      <div class="note-line wide"></div>
+                      <div class="note-line"></div>
+                      <div class="note-line"></div>
+                      <div class="note-line short"></div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="scope" class="band alt-band">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Scope</p>
+              <h2>功能优先级围绕“先管理、再提效、后智能化”展开</h2>
+            </div>
+
+            <div class="scope-table">
+              <div class="scope-row scope-head">
+                <div>阶段</div>
+                <div>目标</div>
+                <div>功能</div>
+              </div>
+              <div class="scope-row">
+                <div>P0</div>
+                <div>让用户先把岗位和进度管起来</div>
+                <div>岗位录入、看板流转、提醒、简历版本关联、匹配结果</div>
+              </div>
+              <div class="scope-row">
+                <div>P1</div>
+                <div>让每次面试都有沉淀</div>
+                <div>面试复盘模板、题库归档、反馈标签、下一轮提醒</div>
+              </div>
+              <div class="scope-row">
+                <div>P2</div>
+                <div>增强效率与个性化体验</div>
+                <div>AI 模拟问答、投递策略建议、Offer 对比与决策辅助</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="roadmap" class="band">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Roadmap</p>
+              <h2>以 2026 年 5 月到 2026 年 7 月为项目推演周期</h2>
+            </div>
+
+            <div class="timeline">
+              <article class="timeline-card">
+                <span class="timeline-date">2026-05-12 - 2026-05-22</span>
+                <h3>机会分析</h3>
+                <p>梳理用户问题、替代方案与竞品优劣，定义切入口。</p>
+              </article>
+              <article class="timeline-card">
+                <span class="timeline-date">2026-05-23 - 2026-06-08</span>
+                <h3>MVP 设计</h3>
+                <p>完成需求拆解、信息架构、用户故事与优先级排序。</p>
+              </article>
+              <article class="timeline-card">
+                <span class="timeline-date">2026-06-09 - 2026-06-22</span>
+                <h3>PRD 与原型</h3>
+                <p>输出产品文档与关键页面高保真方案，验证展示完整度。</p>
+              </article>
+              <article class="timeline-card">
+                <span class="timeline-date">2026-06-23 - 2026-07-01</span>
+                <h3>迭代规划</h3>
+                <p>补充指标假设、版本路线与面试讲述材料，形成作品集闭环。</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="docs" class="band alt-band">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Deliverables</p>
+              <h2>面试时可以直接展开讲的文档清单</h2>
+            </div>
+
+            <div class="doc-grid">
+              <a class="doc-card" href="./docs/01-project-overview.md">
+                <strong>01</strong>
+                <span>项目背景与目标</span>
+              </a>
+              <a class="doc-card" href="./docs/02-competitive-analysis.md">
+                <strong>02</strong>
+                <span>竞品分析</span>
+              </a>
+              <a class="doc-card" href="./docs/03-prd.md">
+                <strong>03</strong>
+                <span>PRD 文档</span>
+              </a>
+              <a class="doc-card" href="./docs/04-user-flow.md">
+                <strong>04</strong>
+                <span>用户旅程与流程</span>
+              </a>
+              <a class="doc-card" href="./docs/05-roadmap-kpi.md">
+                <strong>05</strong>
+                <span>路线图与指标假设</span>
+              </a>
+              <a class="doc-card" href="./docs/06-interview-notes.md">
+                <strong>06</strong>
+                <span>面试讲述版本</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section id="interview" class="band">
+          <div class="container">
+            <div class="section-head">
+              <p class="eyebrow">Interview</p>
+              <h2>这个项目最适合体现的产品经理能力</h2>
+            </div>
+
+            <div class="four-up">
+              <article class="mini-card">
+                <h3>问题抽象</h3>
+                <p>不是堆功能，而是先界定求职链路里真正断裂的位置。</p>
+              </article>
+              <article class="mini-card">
+                <h3>优先级判断</h3>
+                <p>先做岗位管理和进度透明，再补充匹配与复盘能力。</p>
+              </article>
+              <article class="mini-card">
+                <h3>文档表达</h3>
+                <p>从 README 到 PRD 都能体现逻辑清晰、可协作、可复盘。</p>
+              </article>
+              <article class="mini-card">
+                <h3>展示意识</h3>
+                <p>GitHub 页面兼顾内容完整度和视觉呈现，便于外部查看。</p>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
